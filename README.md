@@ -6,10 +6,6 @@ Routine questions get an instant answer from an approved playbook. Everything el
 
 > Demo built for a **fictional health insurer**. The policies, owners and deadlines in `playbook.json` are invented, and all test requests are synthetic. No real personal data is used.
 
-**▶ [Watch the 2-minute demo](PASTE_LOOM_LINK)**
-
-![Requests logged in Notion, grouped by route](docs/notion-board.png)
-
 | Result on 40 test requests | Local model (qwen2.5:7b) |
 |---|---|
 | Requests routed correctly | 95% |
